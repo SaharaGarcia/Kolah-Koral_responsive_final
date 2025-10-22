@@ -1,0 +1,322 @@
+@charset "utf-8";
+* {
+  font-family: "Quicksand", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+	
+    -webkit-box-sizing: border-box;
+    -moz-box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html {
+	font-size: 17px;
+}
+#grid_1 {
+    width: 100vw;
+    height: 500vh;
+    margin-left: auto;
+    margin-right: auto;
+    background-color: #989898;
+    display: grid;
+	grid-template-columns: 20vw repeat(4,1fr);
+	grid-template-rows:15vh 95vh 200vh 170vh auto;
+}
+
+
+header {
+	width: 100vw;
+	height: 15vh;
+	background-color: brown;
+	position: fixed;
+}
+
+
+#logo {
+    width: 20vw;
+    height: 15vh;
+    background-color: #1E5382;
+    float: left;
+}
+
+
+.log1 {
+    width: 100%;
+	height: 100%;
+}
+
+
+nav {
+	width: 80vw;
+	height: 15vh;
+	background-color: coral;
+	float: left;
+}
+
+nav ul {
+    width: 100%;
+    height: 15vh;
+    background-color: #1E5382;
+    list-style-type: none;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    align-items: center;
+    text-align: center;
+}
+a {
+    text-align: center;
+    color: #FFFFFF;
+    text-decoration: none;
+	font-size: 1rem;
+}
+a:hover {
+    text-align: center;
+    color: #8CABF5;
+    text-decoration: none;
+	font-size: 1rem;
+}
+
+
+
+nav ul li {
+    color: #FFFFFF;
+    text-align: center;
+    
+}
+
+
+#vin1 {
+    grid-column: 1/2;
+}
+#vin2 {
+    grid-column: 2/3;
+}
+
+#vin3 {
+    grid-column: 3/4;
+}
+
+#vin4 {
+    grid-column: 4/5;
+}
+
+main {
+    grid-column: 1/6;
+    grid-row: 2/3;
+    background-color: #609EE7;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-image: url(../img/inicioo.gif);
+	z-index: auto;
+}
+
+.titulo {
+    font-size: 4rem;
+    text-align: center;
+    color: #FFFFFF;
+	padding-top: 250px;
+	justify-content: center;
+    align-items: center;
+	margin-top: 100px;
+	margin-left: 30px;
+	margin-right: 30px;
+}
+.descripcion {
+    color: #FFFFFF;
+    text-align: center;
+    font-size: 1rem;
+	justify-content: center;
+    align-items: center;
+	margin-top: 10px;
+	margin-left: 630px;
+	margin-right: 630px;
+}
+
+#grid_1 #sect1 {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    padding-top: 20px;
+    padding-right: 20px;
+    padding-left: 20px;
+    padding-bottom: 20px;
+}
+
+
+#sect1 {
+    grid-column: 1/6;
+    grid-row: 3/4;
+    background-color: #558BD9;
+}
+.nombres {
+    color: #FFFFFF;
+    font-size: 2rem;
+    text-align: center;
+    padding-top: 10px;
+    padding-bottom: 5px;
+}
+
+.contenido {
+    color: #FFFFFF;
+    font-size: 1rem;
+    text-align: center;
+    padding-top: 15px;
+
+}
+#grid_1 #sec3 {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    padding-top: 20px;
+    padding-right: 20px;
+    padding-left: 20px;
+    padding-bottom: 20px;
+}
+
+#sec3 {
+    grid-column: 1/6;
+    grid-row: 4/5;
+    background-color: #3b79c0;
+         
+}
+
+
+.corales {
+    color: #FFFFFF;
+    text-align: center;
+    font-size: 4rem;
+    padding-top: 20px;
+}
+#grid_1 #sec3 article {
+    padding-top: 20px;
+}
+
+.contcoral {
+    color: #FFFFFF;
+    font-size: 1rem;
+    text-align: center;
+    padding-right: 50px;
+    padding-bottom: 30px;
+    padding-top: 10px;
+    padding-left: 50px;
+}
+
+#footer {
+    grid-column: 1/6;
+    grid-row: 5/6;
+    background-color: #609EE7;
+}
+
+#info_contacto {
+    display: grid;
+    grid-template-columns: repeat(3, auto);
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    margin-top: 50px;
+}
+
+.contactanos {
+    text-align: center;
+    text-decoration: none;
+    color: #FFFFFF;
+    font-size: 1rem;
+}
+
+
+
+.contactanos:hover {
+    text-align: center;
+    text-decoration: none;
+    color: #183C88;
+}
+#redes {
+    display: grid;
+    grid-template-columns: repeat(3, auto);
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    margin-top: 5px;   
+}
+
+#redes a {
+    font-size: 2rem;
+}
+/*RESPONSIVE*/
+
+@media (max-width: 768px) {
+ 
+  #grid_1 {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+    width: 100%;
+    height: auto;
+  }
+	
+	a {
+	font-size: 0.65rem;
+   }
+	
+	a:hover {
+	font-size: 0.65rem;
+	}
+
+	
+	.descripcion {
+	text-align: center;
+	font-size: 0.7rem;
+	margin-top: 5px;
+	margin-left: 10px;
+	margin-right: 10px;
+	margin-bottom: 5px;
+}
+	
+	 main {
+    background-image: none;
+  }
+
+	#grid_1 #sect1 {
+    display: grid;
+    grid-template-columns: 1fr;
+}  
+	
+	#grid_1 #sec3 {
+    display: grid;
+    grid-template-columns: 1fr;
+   
+	}	
+
+
+  .contcoral {
+    padding: 0 20px;
+    text-align: center;
+    font-size: 1rem;
+  }
+
+  .titulo {
+	font-size: 1rem;
+	padding-top: 90px;
+  }
+	
+	.contactanos {
+    font-size: 0.7rem;
+   }
+
+
+
+   .contactanos:hover {
+   font-size: 0.7rem;
+	}
+	
+	
+	#info_contacto {
+    margin-top: 20px;
+  }
+	
+	#redes a {
+    font-size: 1.5rem;
+  }
+}
